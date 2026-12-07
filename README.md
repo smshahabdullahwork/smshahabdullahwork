@@ -28,4 +28,4 @@ I build machine learning systems end to end: training deep learning and computer
 
 ## Contact
 
-smshahabdullah@gmail.com · Older projects: [@shahabdullah04](https://github.com/shahabdullah04)
+smshahabdullah@gmail.com · [linkedin.com/in/shah-abdullah-29274924b](https://www.linkedin.com/in/shah-abdullah-29274924b) · Older projects: [@shahabdullah04](https://github.com/shahabdullah04)
